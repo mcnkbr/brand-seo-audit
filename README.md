@@ -12,6 +12,8 @@ ready-to-paste fixes. Use it from the command line or from a built-in local web 
 
 ## Features
 
+![brand-seo-audit dashboard showing the SEO score, findings and site health checks](docs/result.png)
+
 - **SEO site crawler**: follows internal links and sitemap URLs, respects `robots.txt` and crawl-delay.
 - **Technical SEO checks**: titles, meta descriptions, canonicals, Open Graph, viewport, redirects, broken links, heavy CSS/JS.
 - **Indexing audit**: `noindex`, `Disallow: /`, missing `robots.txt` and `sitemap.xml`.
