@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+# audit runs stored as JSON
+.audit/
+*.log
+.DS_Store

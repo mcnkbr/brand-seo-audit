@@ -1,0 +1,53 @@
+{
+  "name": "brand-seo-audit",
+  "version": "0.1.0",
+  "description": "Free open-source SEO audit CLI and local dashboard: crawl a website, check indexing, technical SEO and llms.txt AI readability, get a 0-100 score and ready-to-paste fixes. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mcnkbr/brand-seo-audit.git"
+  },
+  "homepage": "https://github.com/mcnkbr/brand-seo-audit#readme",
+  "bugs": {
+    "url": "https://github.com/mcnkbr/brand-seo-audit/issues"
+  },
+  "private": true,
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "brand-audit": "bin/audit.js"
+  },
+  "scripts": {
+    "start": "node bin/audit.js",
+    "serve": "node server.js",
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "seo",
+    "seo-audit",
+    "site-audit",
+    "crawler",
+    "technical-seo",
+    "llms-txt",
+    "ai-seo",
+    "geo",
+    "robots-txt",
+    "sitemap",
+    "json-ld",
+    "website-audit",
+    "seo-tools",
+    "cli"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0"
+  }
+}
